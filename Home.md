@@ -1,0 +1,3 @@
+Welcome to the Project2021MobileApp wiki!
+
+Dating.ie is a dating app designed to easily find a match for you with the option of using your location to find someone in your area. You can 'like' people you're interested in, and if they like you back you can begin messaging. You can also use your camera to update your profile picture. The app is easy to use with easily accessible pages with icons to begin liking, messaging and updating your profile to find your perfect match!
